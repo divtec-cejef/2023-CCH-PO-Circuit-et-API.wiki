@@ -1,0 +1,40 @@
+# TypeScript
+Lorsque nous programmons avec javascript, il devient vite flagrant que le manque de Types peut vite provoquer de petites erreurs qui pourraient facilement être évitées.
+
+Il existe pour cela TypeScript, qui a pour simple fonctionnalité d'ajouter des types à javascript. Il est intéressant de noter que tout javascript valide est TypeScript valide, mais tout TypeScript valide n'est pas javascript valide.
+De ce fait, il y a besoin de mettre en place un "transpilateur", qui aura pour effet de transformer notre TypeScript en javascript.
+
+A côté de TypeScript, nous allons aussi utiliser nodemon, qui permet de surveiller les changements d'un fichier et de redémarrer l'intérpréteur à chaque changement. nodemon nous recommande aussi d'installer Node.TS, qui permer de lancer un fichier TypeScript sans s'occuper de la transpilation.
+
+## Mise en place de typescript sur le système
+Cette étape n'a besoin d'être effectué qu'une seule fois par système
+1. Installer [Node.JS](https://nodejs.org/en)
+1. Executer `npm i -g ts-node` pour installer l'interpréteur Node.TS
+1. Executer `npm i -g nodemon` pour installer l'outil d'écoute de changements
+
+## Création d'un nouveau projet
+1. Création d'un dossier
+1. Ouvrir un terminal dans le dossier
+1. Executer `npm init -y` pour créer un nouveau projet Node
+1. Executer `npm i typescript` pour y installer typescript
+1. Executer `npx tsc --init` pour initialiser typescript sur le projet
+
+## Lancer un programme typescript
+Executer `npx nodemon <nom du fichier>.ts`. Cette commande aura pour effet de lancer l'interpréteur Node.TS sur le projet, et le redémarrera à chaque changement du fichier.
+
+Il est possible d'écrire `rs` dans la console pour forcer le redémarrage de Node.TS
+
+### Configurer Nodemon
+Il est possible de modifier le comportement de nodemon en utilisant les drapeaux (paramètres commençant par un ou deux tirets "-"). Cependant, la liste des drapeaux peux vite devenir très longue.
+
+Pour remédier à cela, il est possible d'utiliser [un fichier de configuration](https://github.com/remy/nodemon#config-files) en utilisant la clé `"watch"` ou directement d'intégrer la configuration de nodemon au [fichier de configuration du projet (package.json)](https://github.com/remy/nodemon#packagejson)
+
+### Inclure d'autres fichiers
+Si plusieurs fichiers ont besoin d'être surveillés, il est possible d'utiliser le drapeau `--watch <répertoire>`. [Voir la documentation](https://github.com/remy/nodemon#monitoring-multiple-directories)
+
+Il est possible d'inclure cette option dans la configuration.
+
+### Inclure d'autres extensions
+Par défaut, nodemon ne va surveiller que les fichiers ayant comme extension `.js`, `.mjs`, `.coffee`, `.litcoffee` et `.json` ainsi que l'extension du fichier fourni. Pour modifier ce comportement, il est possible d'utiliser le drapeau `-e <extension>`. [Voir la documentation](https://github.com/remy/nodemon#specifying-extension-watch-list)
+
+Similairement à `--watch` il est possible de l'inclure dans la configuration.
