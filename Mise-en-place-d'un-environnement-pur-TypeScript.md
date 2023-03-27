@@ -40,6 +40,11 @@ Par défaut, nodemon ne va surveiller que les fichiers ayant comme extension `.j
 Similairement à `--watch` il est possible de l'inclure dans la configuration.
 
 ## Configurer TypeScript sur WebStorm
-On peut intégrer TypeScript à WebStorm d'une manière très simple, afin de lancer le programme avec le bouton play.
+_On peut intégrer TypeScript à WebStorm d'une manière très simple, afin de lancer le programme avec le bouton play._
 
-Pour ce faire, il faut ajouter la commande `npx nodemon <...>` dans le `package.json`, sous la clé `scripts.start`, puis aller dans la configuration des scripts d'execution de WebStorm, cliquer sur "Ajouter" puis sur npm. La, on lui specifie le script start.
+Pour ce faire : 
+1. Ouvrir le fichier **package.json** 
+2. Dans l'élément "scripts", ajouter la clé "start". Y ajouter la ligne suivante : . `npx nodemon <...>` 
+3. Aller ensuite dans la configuration des scripts d’exécution de **WebStorm** en haut à droite de l'écran. 
+4. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
+5. Sélectionnez **npm**, et dans le champs scripts spécifier `start`
