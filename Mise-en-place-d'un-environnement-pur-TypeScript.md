@@ -7,7 +7,7 @@ De ce fait, il y a besoin de mettre en place un "transpilateur", qui aura pour e
 A côté de TypeScript, nous allons aussi utiliser nodemon, qui permet de surveiller les changements d'un fichier et de redémarrer l'intérpréteur à chaque changement. nodemon nous recommande aussi d'installer Node.TS, qui permer de lancer un fichier TypeScript sans s'occuper de la transpilation.
 
 ## Mise en place de typescript sur le système
-Cette étape n'a besoin d'être effectué qu'une seule fois par système
+_Cette étape n'a besoin d'être effectué qu'une seule fois par système_
 1. Installer [Node.JS](https://nodejs.org/en)
 1. Executer `npm i -g ts-node` pour installer l'interpréteur Node.TS
 1. Executer `npm i -g nodemon` pour installer l'outil d'écoute de changements
@@ -44,7 +44,7 @@ _On peut intégrer TypeScript à WebStorm d'une manière très simple, afin de l
 
 Pour ce faire : 
 1. Ouvrir le fichier **package.json** 
-2. Dans l'élément "scripts", ajouter la clé "start". Y ajouter la ligne suivante : . `npx nodemon <...>` 
+2. Dans l'élément "scripts", ajouter la clé "start". Y ajouter la ligne suivante : `npx nodemon <...>` 
 3. Aller ensuite dans la configuration des scripts d’exécution de **WebStorm** en haut à droite de l'écran. 
 4. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
 5. Sélectionnez **npm**, et dans le champs scripts spécifier `start`
