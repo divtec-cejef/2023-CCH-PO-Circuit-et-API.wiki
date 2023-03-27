@@ -38,3 +38,8 @@ Il est possible d'inclure cette option dans la configuration.
 Par défaut, nodemon ne va surveiller que les fichiers ayant comme extension `.js`, `.mjs`, `.coffee`, `.litcoffee` et `.json` ainsi que l'extension du fichier fourni. Pour modifier ce comportement, il est possible d'utiliser le drapeau `-e <extension>`. [Voir la documentation](https://github.com/remy/nodemon#specifying-extension-watch-list)
 
 Similairement à `--watch` il est possible de l'inclure dans la configuration.
+
+## Configurer TypeScript sur WebStorm
+On peut intégrer TypeScript à WebStorm d'une manière très simple, afin de lancer le programme avec le bouton play.
+
+Pour ce faire, il faut ajouter la commande `npx nodemon <...>` dans le `package.json`, sous la clé `scripts.start`, puis aller dans la configuration des scripts d'execution de WebStorm, cliquer sur "Ajouter" puis sur npm. La, on lui specifie le script start.
