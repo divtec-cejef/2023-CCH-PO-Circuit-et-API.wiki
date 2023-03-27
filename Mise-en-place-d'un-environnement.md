@@ -48,3 +48,22 @@ Pour ce faire :
 3. Aller ensuite dans la configuration des scripts d’exécution de **WebStorm** en haut à droite de l'écran. 
 4. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
 5. Sélectionnez **npm**, et dans le champs scripts spécifier `start`
+
+#Vue.js
+##Création d'un projet
+1. Créer un nouveau projet.
+2. Ouvrir un terminal dans celui-ci.
+3. Exécuter : `npm init vue@latest -y`
+4. Entrer ensuite le nom du projet. 
+5. Faire ensuite les choix suivants : 
+* Add TypeScript : Yes
+* Add JSX Support : No
+* Add Vue Router for Single Page Application development : Yes
+* Add Pinia for state management : No
+* Add Vitest for Unit Testing : No
+* Add an End-to-End Testing Solution : No
+* Add ESLint for code quality : Yes
+* Add Prettier for code formatting : No
+6. Lancer ensuite `cd _nomProjet_`
+7. Lancer `npm install`
+8. Lancer `npm run dev`
