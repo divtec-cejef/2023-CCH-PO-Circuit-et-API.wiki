@@ -1,4 +1,4 @@
-# Inventaire
+# Liste
 
 |Nom|Modèle|Réf|Date de remise|
 |---|---|---|---|
