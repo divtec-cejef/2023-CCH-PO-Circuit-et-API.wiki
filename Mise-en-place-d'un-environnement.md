@@ -56,14 +56,14 @@ Pour ce faire :
 3. Exécuter : `npm init vue@latest -y`
 4. Entrer ensuite le nom du projet. 
 5. Faire ensuite les choix suivants : 
-* Add TypeScript : Yes
-* Add JSX Support : No
-* Add Vue Router for Single Page Application development : Yes
-* Add Pinia for state management : No
-* Add Vitest for Unit Testing : No
-* Add an End-to-End Testing Solution : No
-* Add ESLint for code quality : Yes
-* Add Prettier for code formatting : No
+    * Add TypeScript : **Yes**
+    * Add JSX Support : **No**
+    * Add Vue Router for Single Page Application development : **Yes**
+    * Add Pinia for state management : **No**
+    * Add Vitest for Unit Testing : **No**
+    * Add an End-to-End Testing Solution : **No**
+    * Add ESLint for code quality : **Yes**
+    * Add Prettier for code formatting : **No**
 6. Lancer ensuite `cd <nomProjet>`
 7. Lancer `npm install`
 8. Lancer `npm run dev`
