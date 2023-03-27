@@ -64,6 +64,6 @@ Pour ce faire :
 * Add an End-to-End Testing Solution : No
 * Add ESLint for code quality : Yes
 * Add Prettier for code formatting : No
-6. Lancer ensuite `cd _nomProjet_`
+6. Lancer ensuite `cd <nomProjet>`
 7. Lancer `npm install`
 8. Lancer `npm run dev`
