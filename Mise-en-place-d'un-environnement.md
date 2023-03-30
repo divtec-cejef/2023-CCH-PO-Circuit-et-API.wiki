@@ -49,9 +49,9 @@ Pour ce faire :
 4. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
 5. Sélectionnez **npm**, et dans le champs scripts spécifier `start`
 
-#Vue.js
+# Vue.js
 
-##Création d'un projet
+## Création d'un projet
 
 1. Créer un nouveau projet.
 2. Ouvrir un terminal dans celui-ci.
