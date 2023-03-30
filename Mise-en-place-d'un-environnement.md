@@ -86,8 +86,18 @@ server: {
   },
 });
 
-#VNC
-##Configuration
+# VNC
+## Configuration
 Utilisateur : 
 Mot de passe : Admlocal
 
+# Docker
+## Mise en place
+1. Installer Docker depuis le site officiel.
+
+## Base de données
+1. Ouvrir un terminal et entrer dans le dossier du docker-compose.yml
+2. Lancer le la commande `docker compose up -d`
+3. Pour gérer les crédentials de la base, créer un fichier créer un fichier nommé `.env` contenant `DB_PASSWORD=<MotDePasse>` _(sans les chevrons)_ Ce fichier est ignoré par git.
+
+ 
