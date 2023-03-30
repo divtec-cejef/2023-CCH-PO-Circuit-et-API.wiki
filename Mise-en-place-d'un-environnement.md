@@ -50,11 +50,13 @@ Pour ce faire :
 5. Sélectionnez **npm**, et dans le champs scripts spécifier `start`
 
 #Vue.js
+
 ##Création d'un projet
+
 1. Créer un nouveau projet.
 2. Ouvrir un terminal dans celui-ci.
-3. Exécuter : `npm init vue@latest -y`
-4. Entrer ensuite le nom du projet. 
+3. Exécuter : `npm init vue@latest`
+4. Comme nom de projet, entrer simplement `.`. 
 5. Faire ensuite les choix suivants : 
     * Add TypeScript : **Yes**
     * Add JSX Support : **No**
@@ -66,4 +68,26 @@ Pour ce faire :
     * Add Prettier for code formatting : **No**
 6. Lancer ensuite `cd <nomProjet>`
 7. Lancer `npm install`
-8. Lancer `npm run dev`
+8. Lancer `npm run dev` 
+ 
+## Configuration 
+### Strict mode
+1. Ouvrir le fichier **tsconfig.json**
+2. Créer une nouvelle clé "scrit" dans "compilerOptions".
+3. Lui affecter simplement la valeur `true`.
+
+### Changement de port de Vite
+1. Ouvrir le fichier **vite.config.ts**.
+2.
+ export default define Config ({
+  // ...some configs 
+server: {
+    port: 3000,
+  },
+});
+
+#VNC
+##Configuration
+Utilisateur : 
+Mot de passe : Admlocal
+
