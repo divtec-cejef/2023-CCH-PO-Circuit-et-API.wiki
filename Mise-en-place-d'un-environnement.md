@@ -9,14 +9,13 @@ A côté de TypeScript, nous allons aussi utiliser nodemon, qui permet de survei
 ## Mise en place de typescript sur le système
 _Cette étape n'a besoin d'être effectué qu'une seule fois par système_
 1. Installer [Node.JS](https://nodejs.org/en)
-1. Executer `npm i -g ts-node` pour installer l'interpréteur Node.TS
 1. Executer `npm i -g nodemon` pour installer l'outil d'écoute de changements
 
 ## Création d'un nouveau projet
 1. Création d'un dossier
 1. Ouvrir un terminal dans le dossier
 1. Executer `npm init -y` pour créer un nouveau projet Node
-1. Executer `npm i typescript @types/node` pour y installer typescript
+1. Executer `npm i typescript @types/node ts-node` pour y installer typescript
 1. Executer `npx tsc --init` pour initialiser typescript sur le projet
 
 ## Lancer un programme typescript
