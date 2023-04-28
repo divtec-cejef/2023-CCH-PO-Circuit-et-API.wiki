@@ -109,3 +109,38 @@ server: {
    * node_modules/
    * .env
 
+# Environnement Jelastic
+<img src="https://user-images.githubusercontent.com/94681693/235131007-d85998d0-4f06-42c5-9765-1ced2fd7413b.png"  width="400"></img>
+## Postgres
+1. Créer le nœud de base de donnée Postgres. Version : `PostgreSQL 15.2`
+2. Au niveau des **paramètres** de l'**environnement**, sous **Points d'arrivée**, ajouter un point d'arrivée qui s'applique au nœud de Postgres
+
+![image](https://user-images.githubusercontent.com/94681693/235132837-8e88f014-801e-4078-8427-0d78fc99b632.png)
+
+le port de sortie ne peut pas être changer il est choisi automatiquement.
+
+## API
+1. Créer un nœud NodeJS.
+2. Modifier la variables d'environnement `ROOT_DIR` par `/home/jelastic/ROOT/api`
+3. Configurer le port de sortie (3000) de l'api en ajoutant la variable d'environnement `JELASTIC_EXPOSE` contenant `3000`
+4. Configurer l'auto déploiement avec GitHub.
+
+## Configurer un auto déploiement avec GitHub
+1. Depuis une des session de terminal ssh qui se trouve dans l'environnement, générer un couple de clé publique/privée.
+2. Ajouter la clé public sur le répertoire GitHub, dans **Settings**, **Deploy keys**, **Add deploy key**, coller la clé publique, mettre un titre et ajouter la clé.
+3. Sur Jelastic, dans **Paramètres**, **Clés SSH**, **Clé privées**, **Ajouter une clé privée**, mettre un nom et coller la clé privé, ensuite enregistrer la clée
+4. Dans le **Gestionnaire de déploiement**, **Ajouter un répertoire**, configurer le répertoire comme ci-dessous
+
+![image](https://user-images.githubusercontent.com/94681693/235142662-b9f33efc-e6fd-4ca2-8d0a-edecaeb2c15e.png)
+
+5. Au niveau du déploiement du noeud sur lequel on veut déployer le répertoire, cliquer sur **Déployer à partir de Git / SVN** et configurer le comme ci-dessous :
+
+![image](https://user-images.githubusercontent.com/94681693/235143632-7573e84c-e858-4327-b420-9a856cacdeb4.png)
+
+
+## Vue
+1. Créer un nœud NodeJS.
+2. Modifier la variables d'environnement `ROOT_DIR` par `/home/jelastic/ROOT/front`
+3. Configurer le port interne de docker (8080) de l'application Vue en ajoutant au contenue de la variable d'environnement `DOCKER_EXPOSED_PORT` `8080` après une virugle
+4. Configurer l'auto déploiement avec GitHub. Comme dans l'exemple du dessus
+
