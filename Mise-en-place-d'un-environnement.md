@@ -85,11 +85,6 @@ server: {
   },
 });
 
-# VNC
-## Configuration
-Utilisateur : 
-Mot de passe : Admlocal
-
 # Docker
 ## Mise en place
 1. Installer Docker depuis le site officiel.
