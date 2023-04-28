@@ -120,7 +120,7 @@ server: {
 le port de sortie ne peut pas être changer il est choisi automatiquement.
 
 ## API
-1. Créer un nœud NodeJS.
+1. Créer un nœud NodeJS en choisissant **NPM** comme manageur de packet.
 2. Modifier la variables d'environnement `ROOT_DIR` par `/home/jelastic/ROOT/api`
 3. Configurer le port de sortie (3000) de l'api en ajoutant la variable d'environnement `JELASTIC_EXPOSE` contenant `3000`
 4. Configurer l'auto déploiement avec GitHub.
@@ -139,8 +139,32 @@ le port de sortie ne peut pas être changer il est choisi automatiquement.
 
 
 ## Vue
-1. Créer un nœud NodeJS.
+1. Créer un nœud NodeJS en choisissant **NPM** comme manageur de packet
 2. Modifier la variables d'environnement `ROOT_DIR` par `/home/jelastic/ROOT/front`
 3. Configurer le port interne de docker (8080) de l'application Vue en ajoutant au contenue de la variable d'environnement `DOCKER_EXPOSED_PORT` `8080` après une virugle
 4. Configurer l'auto déploiement avec GitHub. Comme dans l'exemple du dessus
+
+## SSL
+Il faut activer le SSL
+
+## NGINX
+1. Ajouter un noeud NGINX
+2. Dans le dossier `/etc/nginx/conf.d` créer un fichier `my.conf`
+3. Ajouter le code suivant pour configurer les accès http
+```
+http {
+ server {
+    listen 80;
+    location / {
+  		proxy_pass http://10.100.15.243:8080;
+    }
+  
+  	location /api {
+  		rewrite /api/(.*) /$1  break;
+  		proxy_pass http://10.100.5.29:3000;
+  	}
+ }
+}
+```
+4. Dans le fichier `/etc/nginx/nginx.conf` commenter la ligne `include /etc/nginx/nginx-jelastic.conf;` et ajouter la ligne `/etc/nginx/nginx.conf`
 
