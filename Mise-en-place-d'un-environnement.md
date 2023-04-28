@@ -151,7 +151,7 @@ Il faut activer le SSL
 1. Ajouter un noeud NGINX
 2. Dans le dossier `/etc/nginx/conf.d` créer un fichier `my.conf`
 3. Ajouter le code suivant pour configurer les accès http
-```
+```nginx
 http {
  server {
     listen 80;
