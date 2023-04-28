@@ -48,3 +48,16 @@ Pour pouvoir lancer les tests avec la commande `npm run test`, il faut ajouter l
 ```
 
 # Intégration des tests en GitHub Action
+Pour pouvoir lancer les tests automatiquement, il faut utiliser les GitHub Action.
+
+Pour ce faire, il faut créer un fichier `tests.yml` dans `.github/workflows`. Ce fichier est la déclaration de notre action
+
+On veut que nos tests se lancent à la création d'une pull request. Pour ce faire, le fichier doit au minimum contenir ceci:
+```test.yml
+on: 
+  pull_request:
+    branches:
+    - main
+```
+
+Le reste du fichier est propre à chaque projet, et le fichier d'action de ce dépôt est disponible [ici](https://github.com/divtec-cejef/2023-CCH-PO-Circuit-et-API/blob/main/.github/workflows/tests.yml)
