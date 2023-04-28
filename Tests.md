@@ -12,7 +12,7 @@ Afin de pouvoir faire des tests sur nos endpoints, il est nécessaire d'installe
 # Écriture des tests
 Les tests sont écrits dans un fichier nommé `api.test.ts` qui se trouve dans un dossier nommé `test` à la racine de l'API. 
 En-tête du fichier de tests :
-```
+```ts
 process.env.NODE_ENV = "test";
 import "../index";
 import * as models from "../models";
@@ -28,15 +28,12 @@ chai.use(chaiHttp);
 const expect = chai.expect;
 ```
 Exemple de test pour l'API :
-```
+```ts
 describe("Root", () => {
-    it("should return 'It works'", (done) => {
-        chai.request("localhost:3000").get("/")
-            .then((res) => {
-                expect(res).to.have.status(200);
-                expect(res.text).to.equal("It works");
-                done();
-            })
+    it("should return 'It works'", async () => {
+        const res = await chai.request("localhost:3000").get("/")
+        expect(res).to.have.status(200);
+        expect(res.text).to.equal("It works");
     })
 })
 ```
@@ -44,7 +41,7 @@ describe("Root", () => {
 # Configuration de package.json
 Pour pouvoir lancer les tests avec la commande `npm run test`, il faut ajouter la commande pour lancer les tests dans le fichier package.json.
 
-```
+```package.json
 "scripts": {
     "test": "npx mocha -r ts-node/register **/*.test.ts --exit",
 }
