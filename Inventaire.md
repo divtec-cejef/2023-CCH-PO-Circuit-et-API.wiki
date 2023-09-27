@@ -10,3 +10,5 @@
 |WebCam|C920|AIF-1001817||
 |WebCam|C920|AIF-||
 |Docking|||27.09.2023|
+|Trépied|Rollei|EADT-01|27.09.2023|
+|Trépied|Velbon C-600|AIF-100837|27.09.2023|
