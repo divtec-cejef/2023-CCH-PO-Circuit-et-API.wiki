@@ -4,3 +4,8 @@
 |---|---|---|---|
 |Serveur|HP EliteDesk|AIF-101356|27.03.23|
 |Routeur|Linksys|AIF-101278|27.03.23|
+|WebCam|C930e|AIF-101065||
+|WebCam|C930e|AIF-||
+|WebCam|C920|AIF-1001817||
+|WebCam|C920|AIF-||
+|Docking|||27.09.2023|
