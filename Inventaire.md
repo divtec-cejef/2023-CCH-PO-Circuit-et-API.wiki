@@ -4,6 +4,7 @@
 |---|---|---|---|
 |Serveur|HP EliteDesk|AIF-101356|27.03.23|
 |Routeur|Linksys|AIF-101278|27.03.23|
+|NUC||AIF-101266||
 |WebCam|C930e|AIF-101065||
 |WebCam|C930e|AIF-||
 |WebCam|C920|AIF-1001817||
