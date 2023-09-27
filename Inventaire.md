@@ -9,6 +9,7 @@
 |WebCam|C930e|||
 |WebCam|C920|AIF-1001817||
 |WebCam|C920|||
+|WebCam| (720p) ||27.09.2023|
 |Docking|||27.09.2023|
 |Trépied|Rollei|EADT-01|27.09.2023|
 |Trépied|Velbon C-600|AIF-100837|27.09.2023|
