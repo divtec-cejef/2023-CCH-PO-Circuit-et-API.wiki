@@ -8,9 +8,6 @@
 1. Dans `scripts`, ajouter `"dev": "npx nodemon ./index.ts",`
 
 ## Vue.JS
-
-## Création d'un projet
-
 1. Créer un nouveau projet.
 2. Ouvrir un terminal dans celui-ci.
 3. Exécuter : `npm init vue@latest`
