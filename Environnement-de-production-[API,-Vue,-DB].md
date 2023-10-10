@@ -12,7 +12,7 @@ Les serveurs de productions pour la base de données, Vue et l'api sont héberg�
 2. Renommer le nœud par "API"
 3. Modifier ou ajouter les variables d'environnement suivantes:
 
-|nom de la variable|contenu|
+|Nom|Valeur|
 |------------------|-------|
 |DATABASE_URL|postgresql://`<utilisateur de la db>`:`<mot de passe de l'utilisateur db>`@`<adresse ip local de la db>`:5432/postgres?schema=cars|
 |JELASTIC_EXPOSE|3000|
@@ -41,7 +41,7 @@ Les serveurs de productions pour la base de données, Vue et l'api sont héberg�
 2. Renommer le nœud par "View"
 3. Modifier ou ajouter les variables d'environnement suivantes:
 
-|nom de la variable|contenu|
+|Nom|Valeur|
 |------------------|-------|
 |JELASTIC_EXPOSE|8080|
 |RACE_ADDING_AUTHORIZED_SECTION|["`<nom de la section autorisée à ajouter des courses>`"]|
