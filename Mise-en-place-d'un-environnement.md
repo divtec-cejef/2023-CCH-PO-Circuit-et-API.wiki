@@ -1,11 +1,4 @@
 # TypeScript
-Lorsque nous programmons avec javascript, il devient vite flagrant que le manque de Types peut vite provoquer de petites erreurs qui pourraient facilement être évitées.
-
-Il existe pour cela TypeScript, qui a pour simple fonctionnalité d'ajouter des types à javascript. Il est intéressant de noter que tout javascript valide est TypeScript valide, mais tout TypeScript valide n'est pas javascript valide.
-De ce fait, il y a besoin de mettre en place un "transpilateur", qui aura pour effet de transformer notre TypeScript en javascript.
-
-A côté de TypeScript, nous allons aussi utiliser nodemon, qui permet de surveiller les changements d'un fichier et de redémarrer l'intérpréteur à chaque changement. nodemon nous recommande aussi d'installer Node.TS, qui permer de lancer un fichier TypeScript sans s'occuper de la transpilation.
-
 ## Mise en place de typescript sur le système
 _Cette étape n'a besoin d'être effectué qu'une seule fois par système_
 1. Installer [Node.JS](https://nodejs.org/en)
@@ -17,36 +10,16 @@ _Cette étape n'a besoin d'être effectué qu'une seule fois par système_
 1. Executer `npm init -y` pour créer un nouveau projet Node
 1. Executer `npm i --save typescript @types/node ts-node` pour y installer typescript
 1. Executer `npx tsc --init` pour initialiser typescript sur le projet
-
-## Lancer un programme typescript
-Executer `npx nodemon <nom du fichier>.ts`. Cette commande aura pour effet de lancer l'interpréteur Node.TS sur le projet, et le redémarrera à chaque changement du fichier.
-
-Il est possible d'écrire `rs` dans la console pour forcer le redémarrage de Node.TS
-
-### Configurer Nodemon
-Il est possible de modifier le comportement de nodemon en utilisant les drapeaux (paramètres commençant par un ou deux tirets "-"). Cependant, la liste des drapeaux peux vite devenir très longue.
-
-Pour remédier à cela, il est possible d'utiliser [un fichier de configuration](https://github.com/remy/nodemon#config-files) en utilisant la clé `"watch"` ou directement d'intégrer la configuration de nodemon au [fichier de configuration du projet (package.json)](https://github.com/remy/nodemon#packagejson)
-
-### Inclure d'autres fichiers
-Si plusieurs fichiers ont besoin d'être surveillés, il est possible d'utiliser le drapeau `--watch <répertoire>`. [Voir la documentation](https://github.com/remy/nodemon#monitoring-multiple-directories)
-
-Il est possible d'inclure cette option dans la configuration.
-
-### Inclure d'autres extensions
-Par défaut, nodemon ne va surveiller que les fichiers ayant comme extension `.js`, `.mjs`, `.coffee`, `.litcoffee` et `.json` ainsi que l'extension du fichier fourni. Pour modifier ce comportement, il est possible d'utiliser le drapeau `-e <extension>`. [Voir la documentation](https://github.com/remy/nodemon#specifying-extension-watch-list)
-
-Similairement à `--watch` il est possible de l'inclure dans la configuration.
+1. Aller dans le fichier `package.json`
+1. Dans `scripts`, ajouter `"dev": "npx nodemon ./index.ts",`
 
 ## Configurer TypeScript sur WebStorm
 _On peut intégrer TypeScript à WebStorm d'une manière très simple, afin de lancer le programme avec le bouton play._
 
 Pour ce faire : 
-1. Ouvrir le fichier **package.json** 
-2. Dans l'élément "scripts", ajouter la clé "start". Y ajouter la ligne suivante : `npx nodemon <...>` 
-3. Aller ensuite dans la configuration des scripts d’exécution de **WebStorm** en haut à droite de l'écran. 
-4. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
-5. Sélectionnez **npm**, et dans le champs scripts spécifier `start`
+1. Aller dans la configuration des scripts d’exécution de **WebStorm** en haut à droite de l'écran. 
+1. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
+1. Sélectionnez **npm**, et dans le champs scripts spécifier `dev`
 
 # Vue.js
 
