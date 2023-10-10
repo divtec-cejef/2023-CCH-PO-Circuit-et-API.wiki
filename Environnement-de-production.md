@@ -2,12 +2,12 @@
 Les serveurs de productions pour la base de données, Vue et l'api sont hébergés sur Jelastic.
 
 <img src="https://user-images.githubusercontent.com/94681693/235131007-d85998d0-4f06-42c5-9765-1ced2fd7413b.png"  width="400"></img>
-## Postgres
+# Postgres
 1. Créer le nœud de base de donnée Postgres. Version : `PostgreSQL 15.2`
 2. Renommer le nœud par "Cars"
 3. Une config sera ajouté dans [NGINX](#nginx)pour l'accès sur un port différent de 5432
 
-## API
+# API
 1. Créer un nœud NodeJS en choisissant **NPM 16.19.1** comme manageur de packet.
 2. Renommer le nœud par "API"
 3. Modifier ou ajouter les variables d'environnement suivantes:
@@ -23,7 +23,7 @@ Les serveurs de productions pour la base de données, Vue et l'api sont héberg�
 
 4. Configurer l'auto déploiement avec GitHub.
 
-## Configurer un auto déploiement avec GitHub
+# Configurer un auto déploiement avec GitHub
 1. Depuis une des session de terminal ssh qui se trouve dans l'environnement, générer un couple de clé publique/privée.
 2. Ajouter la clé public sur le répertoire GitHub, dans **Settings**, **Deploy keys**, **Add deploy key**, coller la clé publique, mettre un titre et ajouter la clé.
 3. Sur Jelastic, dans **Paramètres**, **Clés SSH**, **Clé privées**, **Ajouter une clé privée**, mettre un nom et coller la clé privé, ensuite enregistrer la clée
@@ -36,7 +36,7 @@ Les serveurs de productions pour la base de données, Vue et l'api sont héberg�
 ![image](https://user-images.githubusercontent.com/94681693/235143632-7573e84c-e858-4327-b420-9a856cacdeb4.png)
 
 
-## Vue
+# Vue
 1. Créer un nœud NodeJS supplémentaire en choisissant **NPM 16.19.1** comme manageur de packet
 2. Renommer le nœud par "View"
 3. Modifier ou ajouter les variables d'environnement suivantes:
@@ -54,7 +54,7 @@ Les serveurs de productions pour la base de données, Vue et l'api sont héberg�
 
 4. Configurer l'auto déploiement avec GitHub. Comme dans l'exemple du dessus
 
-## SSL
+# SSL
 Pour le bon fonctionnement du site web, il est nécessaire d'activer les certificats SSL
 1. Sur le tableau de bord se rendre dans MARKETPLACE
 2. Dans la barre de recherche, rechercher **Let's Encrypt Free SSL** et le sélectionner
@@ -66,7 +66,7 @@ Pour le bon fonctionnement du site web, il est nécessaire d'activer les certifi
 
 6. Cliquer **Install**
 
-## NGINX
+# NGINX
 1. Ajouter un noeud **NGINX 1.24.0** en tant que LoadBalancer
 2. Ajouter une adresse IPv4 publique au nœud 
 3. Renommer le nœud par "Reverse proxy"
