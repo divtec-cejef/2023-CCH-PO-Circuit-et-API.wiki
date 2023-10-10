@@ -33,6 +33,9 @@ Ajouter le dotENV dans le dossier `/video`
 |FTP_USERNAME|`<utilisateur pour le FTP>`|
 |FTP_PASSWORD|`<mot de passe de l'utilisateur`>|
 |VIDEO_URL|https://cpp.ch/videos/courses/|
+|OBS_URL|localhost|
+|OBS_PORT|4455|
+|OBS_PASSWORD|`<mot de passe qui se trouve sur OBS dans Outils, Paramètres du serveur WebSocket, Paramètres du serveur, **Afficher les informations de connexion**, **Mot de passe serveur**>`|
 
 # Configuration du fichier Run
 1. Ouvrir le fichier run.ps1
