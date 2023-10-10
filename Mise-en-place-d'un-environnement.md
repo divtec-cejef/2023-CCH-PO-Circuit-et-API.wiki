@@ -21,15 +21,30 @@ Pour ce faire :
 1. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
 1. Sélectionnez **npm**, et dans le champs **scripts** spécifier `dev -- --host`
 
+
 # Docker
 ## Mise en place
 1. Installer Docker depuis le site officiel.
 
 ## Base de données
 1. Ouvrir un terminal et entrer dans le dossier du docker-compose.yml
-2. Lancer le la commande `docker compose up -d`
-3. Pour gérer les crédentials de la base, créer un fichier créer un fichier nommé `.env` contenant `DB_PASSWORD=<MotDePasse>` _(sans les chevrons)_ Ce fichier est ignoré par git.
+2. Lancer la commande `docker compose up -d db`
+3. Pour gérer les crédentials de la base, créer un fichier nommé `.env` contenant `DB_PASSWORD=<MotDePasse>` _(sans les chevrons)_ Ce fichier est ignoré par git.
 
+## API 
+1. Ouvrir un terminal et entrer dans le dossier du docker-compose.yml
+2. Lancer la commande `docker compose up -d db api`
+3. Pour gérer les credentials de la base ainsi que différent paramètres de l'API, créer un ficher nommé `.env` contentant au moins: 
+    ```env
+        API_HOSTNAME=<le nom de domaine du serveur d'api>
+        DATABASE_URL=postgresql://postgres:<le mdp de la db>@db:5423/postgres?schema=cars
+        DB_PASSWORD=<le mdp de la db>
+        RACE_ADDING_AUTHORIZED_SECTION=["Race"]
+    ```
+4. Il est aussi possible de configurer le port de l'api en ajoutant
+    ```env
+        PORT=<port>
+    ```
 # Environnement de développement pour l'API
 2. Ajouter un fichier .env dans le dossier api contenant `DATABASE_URL="postgresql://<user>:<password>@<serveur>:<port>/<db>?schema=<schema>"`
 3. Si le développement se passe avec docker, ajouter un `.env` dans docker contenant :
