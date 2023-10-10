@@ -14,3 +14,4 @@ Pour ajouter une route avec un slug (route dynamique), il suffit de créer un do
 ## Ajout de page
 # Websocket
 ## Ajout d'évènement
+Pour émettre un évènement sur le websocket, il suffit, n'importe ou dans le code, d'utiliser la fonction `emitEvent()` dont la signature est `emitEvent: (io: EventBroadcaster, eventName: string, data: any) => Promise<void>`. Elle est trouvable dans `/clients/socketio.ts`, et permet d'émettre l'evenement eventName sur le broadcaster io, avec les données data.
