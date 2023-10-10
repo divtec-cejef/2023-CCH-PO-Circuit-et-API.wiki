@@ -30,10 +30,8 @@ Pour ce faire :
    |Nom|Valeur|
    |---|---|
    |VITE_ROUTE_API|https://gp.divtec.ch/api/|
-   |VITE_URL_LIVE_YOUTUBE|urlLive*|
+   |VITE_URL_LIVE_YOUTUBE| <url du live youtube> |
    |VITE_DOMAIN_NAME|gp.divtec.ch|
-
-* URL à récupérer au lancement du live Youtube.
 
 # Docker
 ## Mise en place
