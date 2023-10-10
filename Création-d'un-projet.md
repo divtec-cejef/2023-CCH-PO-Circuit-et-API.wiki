@@ -23,7 +23,6 @@
     * Add Prettier for code formatting : **No**
 6. Lancer ensuite `cd <nomProjet>`
 7. Lancer `npm install`
-8. On peut ensuite lancer le projet avec `npm run -- --dev` 
  
 ### Configuration 
 #### Strict mode
