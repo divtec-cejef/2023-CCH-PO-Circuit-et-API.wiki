@@ -1,6 +1,8 @@
 # Liste des versions
 Ci-suit une liste des versions de nos framework et différentes librairies utilisées. 
 
+## Front
+_Sont listés ici les plus importantes, pour plus d'informations voir `package-lock.json` (__.\front\package-lock.json__)
 |Nom|Version|
 |---|---|
 |Vite|4.1.4|
