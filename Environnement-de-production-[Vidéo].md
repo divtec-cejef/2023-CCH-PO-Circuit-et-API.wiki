@@ -1,3 +1,8 @@
+# Serveur de montage et de stream
+Attention !!!
+
+Il est déconseillé d'utiliser le code du serveur de montage et de streaming l'état actuelle, car il est sujet à des crashs au moment de l'upload de la vidéo sur le FTP
+
 # Création de l'environnement
 1. Installer un PC avec un Windows 11
 2. Attribuer une adresse IP fixe à l'ordinateur
@@ -49,6 +54,8 @@ Ajouter le dotENV dans le dossier `/video`
 3. Dans Général, cocher la case **Exécuter avec les autorisations maximales**
 4. Dans déclencheurs, ajouter un nouveau déclencheur **Au démarrage** et reporter la tâche pendant 1 minute
 5. Dans Actions, ajouter une nouvelle action **Démarrer un programme**, Dans le champs **Programme/script :** entrer `cmd.exe` et ajouter l'argument `/k <Chemin du fichier run.ps1>`
+
+
 
 
 
