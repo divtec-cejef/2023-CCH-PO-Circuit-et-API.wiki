@@ -1,4 +1,4 @@
-_Ci-suit une liste des versions de nos framework et différentes librairies utilisées._
+Ci-suit une liste des versions de nos framework et différentes librairies utilisées.
 
 ## Front
 _Sont listés ici les plus importantes, pour plus d'informations voir `package-lock.json` (.\front\package-lock.json)_
