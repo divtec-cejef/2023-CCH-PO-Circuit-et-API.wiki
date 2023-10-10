@@ -14,7 +14,12 @@ Pour ce faire :
 1. Sélectionnez **npm**, et dans le champs scripts spécifier `dev`
 
 # Vue.JS
+_On peut configurer **Webstorm** pour que fin de lancer le serveur de développement avec le bouton play._
 
+Pour ce faire : 
+1. Aller dans la configuration des scripts d’exécution de **WebStorm** en haut à droite de l'écran. 
+1. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
+1. Sélectionnez **npm**, et dans le champs **scripts** spécifier `dev -- --host`
 
 # Docker
 ## Mise en place
