@@ -7,6 +7,7 @@ Ci-suit une liste des versions de nos framework et différentes librairies utili
 |Vue|3.2.47|
 |Vue QR Code Reader|5.3.6|
 |Vue Router|4.1.6|
+|tsconfig|0.1.3|
 |typeScript|4.8.4|
 |Holiday Avatar|0.0.5|
 |socket.io Client| 4.6.1|
