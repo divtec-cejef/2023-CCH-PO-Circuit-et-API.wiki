@@ -1,4 +1,3 @@
-# Liste des versions
 Ci-suit une liste des versions de nos framework et différentes librairies utilisées. 
 
 ## Front
