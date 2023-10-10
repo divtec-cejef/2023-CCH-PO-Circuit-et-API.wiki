@@ -45,13 +45,6 @@ Pour ce faire :
     ```env
         PORT=<port>
     ```
-# Environnement de développement pour l'API
-2. Ajouter un fichier .env dans le dossier api contenant `DATABASE_URL="postgresql://<user>:<password>@<serveur>:<port>/<db>?schema=<schema>"`
-3. Si le développement se passe avec docker, ajouter un `.env` dans docker contenant :
-   * `DB_PASSWORD=<db password>`
-   * `API_PORT=<port de l'api>`
-3. Puis exécuter `docker compose up -d` dans le dossier docker
-4. Le container d'api va télécharger tous les modules, ainsi que tirer la base de données. Il va redémarrer a chaque changement des fichiers du projet.
 5. Il faut faire attention à ne pas mettre les fichiers et dossiers suivants sur le serveur:
    * .idea/
    * .git/
