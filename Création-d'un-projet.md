@@ -1,4 +1,4 @@
-## TypeScript
+# TypeScript
 1. Création d'un dossier
 1. Ouvrir un terminal dans le dossier
 1. Executer `npm init -y` pour créer un nouveau projet Node
@@ -7,7 +7,7 @@
 1. Aller dans le fichier `package.json`
 1. Dans `scripts`, ajouter `"dev": "npx nodemon ./index.ts",`
 
-## Vue.JS
+# Vue.JS
 1. Créer un nouveau projet.
 2. Ouvrir un terminal dans celui-ci.
 3. Exécuter : `npm init vue@latest`
@@ -24,13 +24,13 @@
 6. Lancer ensuite `cd <nomProjet>`
 7. Lancer `npm install`
  
-### Configuration 
-#### Strict mode
+## Configuration 
+### Strict mode
 1. Ouvrir le fichier **tsconfig.json**
 2. Créer une nouvelle clé "scrit" dans "compilerOptions".
 3. Lui affecter simplement la valeur `true`.
 
-#### Changement de port de Vite
+### Changement de port de Vite
 1. Ouvrir le fichier **vite.config.ts**.
 2. ```ts
     export default define Config ({
