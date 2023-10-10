@@ -14,6 +14,8 @@ Pour ce faire :
 1. Sélectionnez **npm**, et dans le champs scripts spécifier `dev`
 
 # Vue.JS
+
+## Configuration
 _On peut configurer **Webstorm** pour que fin de lancer le serveur de développement avec le bouton play._
 
 Pour ce faire : 
@@ -21,6 +23,17 @@ Pour ce faire :
 1. Sur l'écran qui s'est ouvert, cliqué sur le ➕.
 1. Sélectionnez **npm**, et dans le champs **scripts** spécifier `dev -- --host`
 
+## Variable d'environnement
+1. Dans le dossier **front** du projet, ajouter un fichier `.env`.
+2. A l'intérieur, ajouter les clés suivantes : 
+
+   |Nom|Valeur|
+   |---|---|
+   |VITE_ROUTE_API|https://gp.divtec.ch/api/|
+   |VITE_URL_LIVE_YOUTUBE|urlLive*|
+   |VITE_DOMAIN_NAME|gp.divtec.ch|
+
+* URL à récupérer au lancement du live Youtube.
 
 # Docker
 ## Mise en place
