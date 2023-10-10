@@ -25,13 +25,13 @@
 7. Lancer `npm install`
 8. On peut ensuite lancer le projet avec `npm run -- --dev` 
  
-## Configuration 
-### Strict mode
+### Configuration 
+#### Strict mode
 1. Ouvrir le fichier **tsconfig.json**
 2. Créer une nouvelle clé "scrit" dans "compilerOptions".
 3. Lui affecter simplement la valeur `true`.
 
-### Changement de port de Vite
+#### Changement de port de Vite
 1. Ouvrir le fichier **vite.config.ts**.
 2. ```ts
     export default define Config ({
