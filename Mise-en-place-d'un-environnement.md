@@ -58,8 +58,8 @@ Pour ce faire :
 ### Variables d'environnement
 | Nom | Valeur | Obligatoire |
 | --- | --- | --- |
-| API_HOSTNAME | <le nom de domaine du serveur d'api> | * |
+| API_HOSTNAME | \<le nom de domaine du serveur d'api> | * |
 | DATABASE_URL | postgresql://postgres:<le mdp de la db>@db:5423/postgres?schema=cars | * |
-| DB_PASSWORD | <le mdp de la db> | * |
+| DB_PASSWORD | \<le mdp de la db> | * |
 | RACE_ADDING_AUTHORIZED_SECTION | ["Race"] | * |
-| PORT | <port> |  |
+| PORT | \<port> |  |
