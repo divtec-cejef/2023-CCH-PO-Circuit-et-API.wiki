@@ -5,7 +5,14 @@
 1. Executer `npm i --save typescript @types/node ts-node` pour y installer typescript
 1. Executer `npx tsc --init` pour initialiser typescript sur le projet
 1. Aller dans le fichier `package.json`
-1. Dans `scripts`, ajouter `"dev": "npx nodemon ./index.ts",`
+1. Dans `scripts`, ajouter
+   ```json
+       "dev": "npx nodemon ./index.ts",
+       "prebuild": "npm ci",
+       "build": "tsc",
+       "prestart": "npm run build",
+       "start": "node build/index.js"
+   ```
 
 # Vue.JS
 1. Créer un nouveau projet.
