@@ -47,20 +47,19 @@ Pour ce faire :
 ## API 
 1. Ouvrir un terminal et entrer dans le dossier du docker-compose.yml
 2. Lancer la commande `docker compose up -d db api`
-3. Pour gérer les credentials de la base ainsi que différent paramètres de l'API, créer un ficher nommé `.env` contentant au moins: 
-    ```env
-        API_HOSTNAME=<le nom de domaine du serveur d'api>
-        DATABASE_URL=postgresql://postgres:<le mdp de la db>@db:5423/postgres?schema=cars
-        DB_PASSWORD=<le mdp de la db>
-        RACE_ADDING_AUTHORIZED_SECTION=["Race"]
-    ```
-4. Il est aussi possible de configurer le port de l'api en ajoutant
-    ```env
-        PORT=<port>
-    ```
 5. Il faut faire attention à ne pas mettre les fichiers et dossiers suivants sur le serveur:
    * .idea/
    * .git/
    * .DS_Store/
    * node_modules/
    * .env
+
+
+### Variables d'environnement
+| Nom | Valeur | Obligatoire |
+| --- | --- | --- |
+| API_HOSTNAME | <le nom de domaine du serveur d'api> | * |
+| DATABASE_URL | postgresql://postgres:<le mdp de la db>@db:5423/postgres?schema=cars | * |
+| DB_PASSWORD | <le mdp de la db> | * |
+| RACE_ADDING_AUTHORIZED_SECTION | ["Race"] | * |
+| PORT | <port> |  |
