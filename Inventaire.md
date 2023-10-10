@@ -14,6 +14,7 @@
 
 ---
 
+# Périphériques iMacs
 Section | Souris | Clavier
 -- | -- | --
 Labo | AIF-SOU-04 | AIF-CLA-002
