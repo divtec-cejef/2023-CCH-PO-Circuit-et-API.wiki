@@ -1,3 +1,9 @@
+**ATTENTION !!!**
+
+**Il est déconseillé d'utiliser le code du serveur de montage et de streaming l'état actuelle, car il est sujet à des crashs au moment de l'upload de la vidéo sur le FTP**
+
+**Il faut également changer le début des vidéo car le changement de caméra se remarque au début de l'enregistrement**
+
 # Matériel sur le circuit
 Sur le circuit il y a plusieurs matériels nécessaires
 
@@ -11,9 +17,6 @@ Sur le circuit il y a plusieurs matériels nécessaires
 |2x|Trépieds|Pour positionner une partie des caméras, les autres sont positionnées avec des pinces des Automaticiens|
 
 # Serveur de montage et de stream
-Attention !!!
-
-Il est déconseillé d'utiliser le code du serveur de montage et de streaming l'état actuelle, car il est sujet à des crashs au moment de l'upload de la vidéo sur le FTP
 
 ## Création de l'environnement
 1. Installer un PC avec un Windows 11
