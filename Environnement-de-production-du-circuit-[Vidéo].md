@@ -1,4 +1,4 @@
-**ATTENTION !!!**
+# ⚠️ ATTENTION !!!
 
 **Il est déconseillé d'utiliser le code du serveur de montage et de streaming l'état actuelle, car il est sujet à des crashs au moment de l'upload de la vidéo sur le FTP**
 
