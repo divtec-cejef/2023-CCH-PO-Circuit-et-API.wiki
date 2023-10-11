@@ -30,7 +30,7 @@ Sur le circuit il y a plusieurs matériels nécessaires
 2. Dans Paramètres, Stream (flux), changer le service en **YouTube - RTMPS**, puis cliquer sur **Utiliser une clé de stream** et ajouter la clé RMTPS récupérée depuis gestionnaire de live de YouTube
 3. Dans Outils, Paramètres du serveur WebSocket, cocher la case **Activer le serveur WebSocket** et vérifier que le port est le **4455**
 4. Créer une scène par secteur de la course, nommés de 1 - nombre de secteurs de course
-5. Créer une scène nommée globale qui correspond à la scène diffusée en live lorsqu'il n'y a pas de courses
+5. Créer une scène nommée "**global**" qui correspond à la scène diffusée en live lorsqu'il n'y a pas de courses
 6. Pour chaque scène ajouté un **Périphérique de capture vidéo** qui correspond à une caméra et pensant à y activer le son
 
 ## Configuration pour lancement avec PyCharm
