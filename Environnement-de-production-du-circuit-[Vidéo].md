@@ -33,6 +33,11 @@ Sur le circuit il y a plusieurs matériels nécessaires
 5. Créer une scène nommée "**global**" qui correspond à la scène diffusée en live lorsqu'il n'y a pas de courses
 6. Pour chaque scène ajouté un **Périphérique de capture vidéo** qui correspond à une caméra et pensant à y activer le son
 
+## Création de l'environnement python
+1. Dans File, settings, Project, Python Interpreter, cliquer **Add Interpreter**, **Add local interpreter**, sélectionner **Virtual environnement**
+2. Sous environnement sélectionner **New**
+3. Location: `video/venv/`
+
 ## Configuration pour lancement avec PyCharm
 1. Dans **Editer les configuration** cliquer **+**
 2. Sélectionner **FastAPI**
@@ -40,8 +45,15 @@ Sur le circuit il y a plusieurs matériels nécessaires
 4. Sélectionner le **Application file** qui est `/video/main.py`
 5. Configurer les **Uvicorn options** avec `--reload --host <adresse ip attribué au pc> --port 80`
 6. Configurer le  **Working directory** qui est `/video`
+7. Configurer le **Python Interpreter** qui est le nouvel interpréteur créé
+
+## Installation des librairies
+1. Dans PyCharm, ouvrir le terminal et faire `cd /video`
+2. Lancer la commande `pip install fastapi uvicorn python-dotenv obsws-python requests`
 
 ## Ajout d'un dotENV
+[Documentation pour les dotEnv en python](https://www.python-engineer.com/posts/dotenv-python/)
+
 Ajouter le dotENV dans le dossier `/video`
 |Nom|Valeur|
 |---|---|
