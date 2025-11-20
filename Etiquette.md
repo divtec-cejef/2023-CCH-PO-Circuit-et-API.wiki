@@ -1,12 +1,23 @@
 # Créer de nouvelle étiquette et mettre à jour la base de données
 **⚠️ Les actions suivantes doivent être fait sur google spreedsheet en non sur excel qui est moins personnalisable**
 
+## Trouver les informations
 Pour récupérer les informations des nouvelles étiquettes et pour remplir la base de donnée avec de nouveau utilisateur il faut aller sur la google spreedsheet d’exemple (le lien n'est pas dans le github car il y a des mots de passe dessus).
 
 Une fois dessus il faut aller sur la feuille "création-NEW-données".
 
+## Mettre à jour les mots de passe
 Il faut ensuite remplir le premier champ password avec cette formule "=ALEA.ENTRE.BORNES(1000;9999)" puis étendre la case sur toute la colonne (C'est normal si le hash ne marche plus).
 
-Une fois que toute la colonne des passwords est randomisé sélectionner la colonne en entier est copier là puis faite "ctrl" + "maj" + "V". Si tout à bien fonctionner les cases ne devrait plus contenir de formule et les mot de passe devrait avoir changé.
+Une fois que toute la colonne des passwords est randomisé sélectionner la colonne en entier est copier là puis faite "ctrl" + "maj" + "V" pour ne coller que les données. Si tout à bien fonctionner les cases password ne devrait plus contenir de formule, les mot de passe devrait avoir changé et le hash devrait fonctionner (si ce n'est pas le cas mettez à jour la feuille, si ce n'est toujours pas bon, refaite les étapes précédentes).
 
-Quand toute les données sont prêtes faire "ctrl" + "A" sur l'une des cases du tableau afin de le sélectionner en entier et "ctrl" + "C"
+## Créer la nouvelle feuille de donnée
+Quand toute les données sont prêtes faire "ctrl" + "A" sur l'une des cases du tableau afin de le sélectionner en entier et copier là. Créer alors une nouvelle feuille et appeler là : PO-"L'année des portes ouverte". Dans cette nouvelle feuille faite "ctrl" + "maj" + "V" pour ne coller que les données.
+
+Si tout à correctement fonctionner vous avez donc une nouvelle feuille avec un tableau avec uniquement des données et aucune formule.
+
+## Préparer les étiquettes
+Pour préparer les étiquettes il faut dupliquer la feuille récemment créer et ne garder que les colonnes "lien", "query_id" et "password". Une fois qu'il ne reste que ces trois colonnes dans le document, quel sont dans l'ordre donnée auparavant et que le tableau se trouve tout en haut de la feuille cliquer sur "Fichier" puis "Télécharger" et enfin "Valeurs séparé par des virgules (.csv)" pour
+
+
+
