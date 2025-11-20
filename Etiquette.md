@@ -22,5 +22,9 @@ Pour préparer les étiquettes il faut dupliquer la feuille récemment créer et
 ## Imprimer les étiquettes
 Toute les informations se trouve sur ce git-hub (Je sais pas comment ça marche donc demander à Chapuis Dario) : https://github.com/Thex-Thex/QL-Brother-label-print
 
+## Mettre les données dans la base de données
+
+
+
 
 
