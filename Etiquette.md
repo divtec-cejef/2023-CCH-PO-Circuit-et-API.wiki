@@ -17,7 +17,10 @@ Quand toute les données sont prêtes faire "ctrl" + "A" sur l'une des cases du 
 Si tout à correctement fonctionner vous avez donc une nouvelle feuille avec un tableau avec uniquement des données et aucune formule.
 
 ## Préparer les étiquettes
-Pour préparer les étiquettes il faut dupliquer la feuille récemment créer et ne garder que les colonnes "lien", "query_id" et "password". Une fois qu'il ne reste que ces trois colonnes dans le document, quel sont dans l'ordre donnée auparavant et que le tableau se trouve tout en haut de la feuille cliquer sur "Fichier" puis "Télécharger" et enfin "Valeurs séparé par des virgules (.csv)" pour
+Pour préparer les étiquettes il faut dupliquer la feuille récemment créer et ne garder que les colonnes "lien", "query_id" et "password". Une fois qu'il ne reste que ces trois colonnes dans le document, quel sont dans l'ordre donnée auparavant et que le tableau se trouve tout en haut de la feuille cliquer sur "Fichier" puis "Télécharger" et enfin "Valeurs séparé par des virgules (.csv)" pour obtenir le fichier pour créer les étiquettes.
+
+## Imprimer les étiquettes
+Toute les informations se trouve sur ce git-hub (Je sais pas comment ça marche donc demander à Chapuis Dario) : https://github.com/Thex-Thex/QL-Brother-label-print
 
 
 
