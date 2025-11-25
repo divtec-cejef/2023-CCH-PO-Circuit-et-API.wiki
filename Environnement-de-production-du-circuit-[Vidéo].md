@@ -1,8 +1,6 @@
-# ⚠️ ATTENTION !!!
+# Le lien
+https://github.com/divtec-cejef/2025-JRA-PO-Gestion-course
 
-**Il est déconseillé d'utiliser le code du serveur de montage et de streaming l'état actuelle, car il est sujet à des crashs au moment de l'upload de la vidéo sur le FTP**
-
-**Il faut également changer le début des vidéo car le changement de caméra se remarque au début de l'enregistrement**
 
 # Matériel sur le circuit
 Sur le circuit il y a plusieurs matériels nécessaires
