@@ -1,4 +1,4 @@
-# **⚠️⚠️ Les tests ont été désactivé pour faciliter la mise en production ⚠️⚠️**
+# **⚠️Les tests ont été désactivé pour faciliter la mise en production⚠️**
 
 
 # Installation des librairies pour les tests
