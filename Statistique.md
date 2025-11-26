@@ -1,6 +1,39 @@
-# Mise à jour
-Pour créer des statistiques pour une nouvel année ou pour changer les données d'une années lancer la commande "node run-sql.js" à la racine du projet via un terminal et spécifié l'année des portes ouvertes dans l'invite de commande. Cela créera ou modifiera un fichier Json dans le dossier /resultats-statisitique.
+# Statistique
+## Mettre à jour les statistiques
+1) Clonez ce projet en local avec WebStorm
+2) Créez une nouvelle branche et nommez la `statistique-année` (année: c'est l'année actuelle des portes ouvertes)
+3) Ouvrez le terminal de WebStorm (`alt + f12` ou `alt + fn + f12`)  
+4) Vérifiez que vous êtes bien à la racine du projet (`PS C:\cheminDuProjet\2023-CCH-PO-Circuit-et-API>`)
+5) Lancez `npm install pg`
+6) Puis `node run-sql.js` et spécifiez l'année (suivez les instructions se trouvant sur le terminal)
+7) Pour valider la mise à jour des statistiques, allez dans le dossier [`/resultats-statistique`], et vérifiez si vous trouvez un fichier se nommant [`resultatStat_année1-année2.json`]
+8) Ensuite, sur le projet webStorm, allez dans [`/front/src/views/StatistiqueView.vue`]
+9) vous trouverez ceci : 
+```
+import stat2024A2025 from '../../../resultats-statistique/resultatStat_2024-2025.json';
+import stat2025A2026 from '../../../resultats-statistique/resultatStat_2025-2026.json';
 
-# Accès
-Aller sur https://gp.divtec.ch/admin/statistique et sélectionner l'année.
+const statistiquesParAnnee = {
+  '2024-2025': stat2024A2025,
+  '2025-2026': stat2025A2026
+};
+```
+10) Admettons par exemple, que vous voulez ajouter l'année 2026-2027. Ajoutez ces lignes dans le code ci-dessus : 
+```
+import stat2026A2027 from '../../../resultats-statistique/resultatStat_2026-2027.json'; // ajoutez ceci
+
+const statistiquesParAnnee = {
+  '2024-2025': stat2024A2025,
+  '2025-2026': stat2025A2026,
+  '2026-2027': stat2026A2027, // ajoutez ceci
+};
+```
+## Mettre en production
+1) Faites une pull request de la branche `statistique-année` à `main` et validez-la
+2) Demandez les accès pour Jelastic Cloud (se trouve dans Infomaniak, dans la section cloud computing) à un professeur (par exemple : Normand Paratte)
+3) Une fois cela fait, connectez-vous à Jelastic avec ces accès
+4) Puis, allez dans [`Voitures PO 2023 - 2025`], puis [`Vue`], puis [`Déploiements`] et enfin [`ROOT`]. 
+5) En survolant le `ROOT`, vous verrez une flèche verte qui pointe vers le bas, cliquez dessus pour mettre vos modifications en production (cela peut prendre un certain temps
+
+Maintenant, vous pouvez consulter les statistiques sur [`https://gp.divtec.ch/admin/statistique`](https://gp.divtec.ch/admin/statistique)
 
