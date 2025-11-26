@@ -23,7 +23,7 @@ Pour préparer les étiquettes il faut dupliquer la feuille récemment créer et
 Toute les informations se trouve sur ce git-hub (Je sais pas comment ça marche donc demander à Chapuis Dario) : https://github.com/Thex-Thex/QL-Brother-label-print
 
 ## Mettre les données dans la base de données
-Copiez toute les données de la colonne "SQL Script" présente sur la feuille "PO-année" dans un fichier texte présent seul dans un dossier. Puis renommez ce dernier "input.sql".
+Copiez toute les données de la colonne "SQL Script" présente sur la feuille "PO-année" dans un fichier texte présent seul dans un dossier. Puis renommez ce fichier "input.sql".
 Ajouter dans le même dossier un fichier python avec ce code : 
 ```
 import re
@@ -46,8 +46,14 @@ with open("output.sql", "w") as f:
 
 print("Fichier corrigé généré : output.sql")
  ```
-Lancer ce script python devrait généré un fichier "output.sql".
-Vous pouvez ensuite ouvrir le fichier "output.sql"
+Lancer ce script python devrait généré, dans le même dossier, un fichier "output.sql".
+Vous pouvez ensuite ouvrir le fichier "output.sql" et contrôler qu'il contienne des requêtes sql utilisable (pas de guillemet au début et à la fin).
+
+Une fois que les requêtes pour ajouter les nouvelles voitures sont prêtes, il faut **CREER UNE SAUVEGARDE DE LA BD** pour éviter de supprimer malencontreusement des données. 
+
+Pour ce faire il faut : 
+1. aller sur la base de donné via webstorm ou datagrip
+2. faire un click droit sur le schéma "cars" sélectionner "Import/Export" puis "export with 'pg_dump'"
 
  
 
