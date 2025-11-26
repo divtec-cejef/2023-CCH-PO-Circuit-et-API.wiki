@@ -2,7 +2,7 @@
 Le lien du github :
 https://github.com/divtec-cejef/2025-JRA-PO-Gestion-course
 
-**⚠️ La suite de la documentation est obsolète se référé aux github présent dans **
+**⚠️ La suite de la documentation est obsolète se référé aux github présent en haut de la page**
 # Matériel sur le circuit
 Sur le circuit il y a plusieurs matériels nécessaires
 
