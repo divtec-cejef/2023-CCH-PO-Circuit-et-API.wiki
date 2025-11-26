@@ -1,3 +1,6 @@
+# **⚠️⚠️ Les tests ont été désactivé pour faciliter la mise en production ⚠️⚠️**
+
+
 # Installation des librairies pour les tests
 Afin de pouvoir faire des tests sur nos endpoints, il est nécessaire d'installer les deux librairies suivantes :
 1. Mocha
