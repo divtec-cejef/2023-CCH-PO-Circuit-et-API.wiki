@@ -36,7 +36,7 @@ Le programme s'occupe de :
 - enregistrement de la course
 - upload de la vidéo sur le ftp
 - montage vidéo
-- envoie des bonus pour modifier le circuit.
+- envoie des bonus pour modifier le circuit
 
 ## Mise en place
 Créer un fichier .env  à la racine contenant ces champs avec leurs valeurs.
@@ -73,6 +73,7 @@ Voilà les étapes à suivre pour démarrer le programme :
 8. Et appuyer de nouveau sur le buzzer pour tester les réflexes
 9. Une fois la course finie, récupérer le véhicule, puis appuyer sur le buzzer (le compteur devrait être à 00:00)
 10. La personne peut voir les informations de sa course sur l’écran (le QR-code mène à la vidéo)
+
 Puis recommencer pour chaque nouvelle personne souhaitant faire une course
 
 
