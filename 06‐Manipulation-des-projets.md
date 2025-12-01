@@ -10,6 +10,9 @@ Le fichier typescript doit exporter une fonction de type RouteHandler, qui est e
 ### Slug
 Pour ajouter une route avec un slug (route dynamique), il suffit de créer un dossier nommé `slug` dans l'url.
 
+## Tester le fonctionnement
+Aller dans le dossier api dans le terminal puis lancer `npm run dev` et sélectionner le localhost pour accéder à l'api.
+
 # Front
 ## Ajout de page
 1. Créer un nouveau composant Vue dans le dossier `.\front\src\views\`
@@ -18,11 +21,12 @@ Pour ajouter une route avec un slug (route dynamique), il suffit de créer un do
     {
       path: '/<lien choisi pour accèder à la page>',
       name: '<nom de la page>',
-      component: <Nom du composant>
-    }
-````
+      component: '<Nom du composant>'
+    }```
 
-`
+## Tester le fonctionnement
+Aller dans le dossier front dans le terminal puis lancer `npm run dev` et sélectionner le localhost pour accéder au site.
+
 # Websocket
 ## Ajout d'évènement
 Pour émettre un évènement sur le websocket, il suffit, n'importe ou dans le code, d'utiliser la fonction `emitEvent()` dont la signature est `emitEvent: (io: EventBroadcaster, eventName: string, data: any) => Promise<void>`. Elle est trouvable dans `/clients/socketio.ts`, et permet d'émettre l'evenement eventName sur le broadcaster io, avec les données data.
