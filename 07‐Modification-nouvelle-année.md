@@ -30,3 +30,6 @@ const sponsors = [
 ];
 ```
 4) Pour ajouter un sponsor, il suffit d'ajout son image dans [front/src/assets/img], puis de l'importer (comme dans l'exemple ci-dessus). Ensuite, il faut ajouter une nouvelle colonne dans le tableau, avec le nom et l'image du sponsor
+
+5) Allez voir la page manipulations des projets pour accéder au site en localhost
+6) Allez sur /admin/sponsors?query_id=1111 sur le site en localhost
