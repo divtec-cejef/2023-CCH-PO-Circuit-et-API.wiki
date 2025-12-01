@@ -6,8 +6,6 @@
 - > Capcupt, Canva 
 
 # Les fichiers 
-Les fichiers blender ainsi que les vidéos ce trouve dans front -> src -> assets -> other
-Il y a :
 - Animation du début
 - Animation de fin
 - Les différents modèles blender
