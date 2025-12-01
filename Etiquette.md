@@ -81,6 +81,7 @@ Si tout a fonctionné correctement alors la table car doit contenir tout les uti
 
 ## Imprimer étiquette
 **⚠️ Ne passer à cette étape qu'après avoir ajouter les données à la base de données**
+
 Toute les informations se trouve sur ce git-hub (Je sais pas comment ça marche donc demander à Chapuis Dario) : https://github.com/Thex-Thex/QL-Brother-label-print
 
 
