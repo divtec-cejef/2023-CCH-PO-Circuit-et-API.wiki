@@ -1,9 +1,9 @@
 # Étapes pour mettre à jour le projet pour une nouvelle années
 
 ## 1. statistiques
-voir la page statistique se trouvant sur le wiki
+voir la page `08-Statistique` se trouvant sur le wiki
 ## 2. étiquette
-voir la page étiquettes se trouvant sur le wiki
+voir la page `08-Etiquettes` se trouvant sur le wiki
 
 ## 3. maj base de donnée
 voir la page étiquettes sous le sous titre "Mettre les données dans la base de donnée" se trouvant sur le wiki
