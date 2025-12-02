@@ -3,10 +3,10 @@
 ## 1. statistiques
 voir la page `08-Statistique` se trouvant sur le wiki
 ## 2. étiquette
-voir la page `08-Etiquettes` se trouvant sur le wiki
+voir la page `08-Etiquette` se trouvant sur le wiki
 
 ## 3. maj base de donnée
-voir la page étiquettes sous le sous titre "Mettre les données dans la base de donnée" se trouvant sur le wiki
+voir la page `08-Etiquette` sous le sous titre "Mettre les données dans la base de donnée" se trouvant sur le wiki
 
 ## 4. mettre à jour sponsor
 1) Cloner ce projet en local avec WebStorm
