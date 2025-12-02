@@ -84,7 +84,15 @@ Si tout a fonctionné correctement alors la table car doit contenir tout les uti
 
 Toute les informations se trouve sur ce git-hub dans le fichier `doc-imprimante.md` (en cas de problème demander à Chapuis Dario) : https://github.com/Thex-Thex/QL-Brother-label-print
 
+## Qr-Code admin
+Les Qr-Code admin sont utilisé pour ajouter des bonus à un utilisateur. Il y en a un par bonus, il faut donc les donner aux chef de chaque section
 
+### Imprimer
+Les Qr-Code admin peuvent être imprimer par une imprimante normale. Tout les Qr-Code sont disponible dans le répertoire partagé et ne doivent pas être changer chaque année.
 
+### Utilisation du Qr-Code
+1. Scannez un qr code admin
+2. Sur le site sélectionner la section
+3. Scannez les personnes qui doivent obtenir les bonus
 
 
