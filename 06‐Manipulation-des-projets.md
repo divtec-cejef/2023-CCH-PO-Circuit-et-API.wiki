@@ -10,6 +10,22 @@ Le fichier typescript doit exporter une fonction de type RouteHandler, qui est e
 ### Slug
 Pour ajouter une route avec un slug (route dynamique), il suffit de créer un dossier nommé `slug` dans l'url.
 
+## Configuration de l'api
+
+### Fichier .env
+1. Dans l'arborescence des fichiers allez sur `[2023-CCH-PO-Circuit-et-API/api]` et créez un fichier .env
+2. Ajouter cette ligne au .env :
+```
+DATABASE_URL="postgresql://`nomUtilisateur`:`motDePasse`@`adresseIP`:`Port`/postgres?schema=cars"
+```
+### Commande pour configurer l'api
+1. Ouvrez un terminal
+2. Faites `npm install -g ts-node typescript`
+3. Ensuite faites `cd api`
+4. Faites `npm install dotenv` et `npm install @types/node --save-dev`¨
+5. Faites `npx prisma generate`
+
+
 ## Tester le fonctionnement
 Aller dans le dossier api dans le terminal puis lancer `npm run dev` et sélectionner le localhost pour accéder à l'api.
 
@@ -23,6 +39,16 @@ Aller dans le dossier api dans le terminal puis lancer `npm run dev` et sélecti
       name: '<nom de la page>',
       component: '<Nom du composant>'
     }```
+
+## Configuration fichier .env
+1. Dans l'arborescence des fichiers allez sur `[2023-CCH-PO-Circuit-et-API/front]` et créez un fichier .env
+2. Ajoutez ces lignes :
+```
+VITE_ROUTE_API=https://gp.divtec.ch/api/
+VITE_URL_LIVE_YOUTUBE=https://www.youtube.com/watch?v=-AnV9s6B-Vo
+VITE_DOMAIN_NAME=gp.divtec.ch
+```
+
 
 ## Tester le fonctionnement
 Aller dans le dossier front dans le terminal puis lancer `npm run dev` et sélectionner le localhost pour accéder au site.
