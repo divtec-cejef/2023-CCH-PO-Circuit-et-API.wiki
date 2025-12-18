@@ -1,14 +1,15 @@
 # Statistique
 ## Mettre à jour les statistiques
-1) Clonez ce projet en local avec WebStorm
-2) Créez une nouvelle branche et nommez la `statistique-année` (année: c'est l'année actuelle des portes ouvertes)
-3) Ouvrez le terminal de WebStorm (`alt + f12` ou `alt + fn + f12`)  
-4) Vérifiez que vous êtes bien à la racine du projet (`PS C:\cheminDuProjet\2023-CCH-PO-Circuit-et-API>`)
-5) Lancez `npm install pg`
-6) Puis `node run-sql.js` et spécifiez l'année (suivez les instructions se trouvant sur le terminal)
-7) Pour valider la mise à jour des statistiques, allez dans le dossier [`/resultats-statistique`], et vérifiez si vous trouvez un fichier se nommant [`resultatStat_année1-année2.json`]
-8) Ensuite, sur le projet webStorm, allez dans [`/front/src/views/StatistiqueView.vue`]
-9) vous trouverez ceci : 
+1) Dans WebStorm, aller dans `File` -> `New` -> `Project from Version Control`
+2) Coller l'url de ce dépot github et selectionner `Clone`
+3) Créez une nouvelle branche et nommez la `statistique-année` (année: c'est l'année actuelle des portes ouvertes)
+4) Ouvrez le terminal de WebStorm (`alt + f12` ou `alt + fn + f12`)  
+5) Vérifiez que vous êtes bien à la racine du projet (`PS C:\cheminDuProjet\2023-CCH-PO-Circuit-et-API>`)
+6) Lancez `npm install pg`
+7) Puis `node run-sql.js` et spécifiez l'année (suivez les instructions se trouvant sur le terminal)
+8) Pour valider la mise à jour des statistiques, allez dans le dossier [`/resultats-statistique`], et vérifiez si vous trouvez un fichier se nommant [`resultatStat_année1-année2.json`]
+9) Ensuite, sur le projet webStorm, allez dans [`/front/src/views/StatistiqueView.vue`]
+10) vous trouverez ceci : 
 ```
 import stat2024A2025 from '../../../resultats-statistique/resultatStat_2024-2025.json';
 import stat2025A2026 from '../../../resultats-statistique/resultatStat_2025-2026.json';
@@ -18,7 +19,7 @@ const statistiquesParAnnee = {
   '2025-2026': stat2025A2026
 };
 ```
-10) Admettons par exemple, que vous voulez ajouter l'année 2026-2027. Ajoutez ces lignes dans le code ci-dessus : 
+11) Admettons par exemple, que vous voulez ajouter l'année 2026-2027. Ajoutez ces lignes dans le code ci-dessus : 
 ```
 import stat2026A2027 from '../../../resultats-statistique/resultatStat_2026-2027.json'; // ajoutez ceci
 
