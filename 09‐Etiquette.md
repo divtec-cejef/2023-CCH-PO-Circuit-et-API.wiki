@@ -82,7 +82,7 @@ Si tout a fonctionné correctement alors la table car doit contenir tout les uti
 ## Imprimer étiquette
 **⚠️ Ne passer à cette étape qu'après avoir ajouter les données à la base de données**
 
-Toute les informations se trouve sur ce git-hub dans le fichier `doc-imprimante.md` (en cas de problème demander à Chapuis Dario) : https://github.com/Thex-Thex/QL-Brother-label-print
+Le nécessaire à l'impression des étiquettes ce trouve dans le dossier `impression-etiquettes`, la documentation sur l'utilisation se trouve dans le fichier `doc-imprimante.md`
 
 ## Qr-Code admin
 Les Qr-Code admin sont utilisé pour ajouter des bonus à un utilisateur. Il y en a un par bonus, il faut donc les donner aux chef de chaque section
