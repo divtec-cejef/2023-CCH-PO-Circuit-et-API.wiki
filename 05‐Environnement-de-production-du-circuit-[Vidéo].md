@@ -3,8 +3,9 @@
 1. Installer un PC avec un Windows 11
 2. Attribuer une adresse IP fixe à l'ordinateur
 3. Installer [OBS Studio](https://obsproject.com/fr/download)
-4. Installer python 3.9
-5. Installer PyCharm
+4. Installer MediaMTX (winget install bluenviron.mediamtx)
+5. Installer python 3.9
+6. Installer PyCharm
 
 ## Configuration d'OBS
 1. Dans Paramètres, Sortie, Enregistrement, changer le chemin d'enregistrement en `C:\USERS\Admin\Videos`
